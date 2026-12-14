@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d19">
+<title>Potential Nexus</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;background:#080d19;color:#e8efff;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+header{
+text-align:center;padding:35px 15px;
+background:#101b30;border-bottom:1px solid #293d5c;
+}
+.logo{font-size:27px;font-weight:bold;color:#91bdff}
+.sub{font-size:11px;color:#91a5c3;margin-top:8px}
+main{max-width:650px;margin:auto;padding:22px 16px}
+h2{font-size:22px}
+.intro{color:#a7b8d2;line-height:1.9;font-size:14px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:25px 0}
+.card{
+background:#111e32;border:1px solid #293d5c;
+border-radius:15px;padding:20px 10px;text-align:center
+}
+.symbol{font-size:30px}
+.card h3{font-size:16px}
+.card p{font-size:12px;color:#91a5c3}
+.panel{
+background:#101b30;border:1px solid #293d5c;
+border-radius:15px;padding:17px;margin-top:20px
+}
+.status{color:#82d8ad;font-size:12px}
+.chat{
+height:160px;overflow:auto;background:#080f1d;
+padding:12px;border-radius:10px;margin:14px 0;
+font-size:14px;line-height:1.9
+}
+.inputrow{display:flex;gap:8px}
+input{
+flex:1;min-width:0;background:#080f1d;color:white;
+border:1px solid #354968;border-radius:9px;padding:12px
+}
+button{
+background:#28548a;color:white;border:0;
+border-radius:9px;padding:12px 17px;font-size:14px
+}
+footer{text-align:center;padding:30px;color:#7185a3;font-size:11px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">POTENTIAL NEXUS ∞</div>
+<div class="sub">CREATIVE INTELLIGENCE PLATFORM</div>
+</header>
+<main>
+<h2>مرحباً بك في Nexus</h2>
+<p class="intro">
+مرحباً بك في النواة الأولى لمنصة Potential Nexus.
+مساحة مستقلة للشخصيات الرقمية والذاكرة والذكاء الاصطناعي.
+</p>
+<div class="cards">
+<div class="card">
+<div class="symbol">♾️</div>
+<h3>Nexus</h3>
+<p>النواة المركزية</p>
+</div>
+<div class="card">
+<div class="symbol">✦</div>
+<h3>Thais</h3>
+<p>شخصية رقمية قيد التطوير</p>
+</div>
+<div class="card">
+<div class="symbol">◈</div>
+<h3>Memory</h3>
+<p>الذاكرة والأرشفة</p>
+</div>
+<div class="card">
+<div class="symbol">⌘</div>
+<h3>Research Lab</h3>
+<p>مختبر التجارب</p>
+</div>
+</div>
+<section class="panel">
+<h3>نافذة المحادثة التجريبية</h3>
+<div class="status">● PNX Prototype</div>
+<div class="chat" id="chat">
+مرحباً! هذه أول واجهة تجريبية لـ Potential Nexus.
+</div>
+<div class="inputrow">
+<input id="message" placeholder="اكتب رسالتك هنا...">
+<button onclick="sendMessage()">إرسال</button>
+</div>
+</section>
+</main>
+<footer>
+POTENTIAL NEXUS ∞ — VERSION 1.0<br>
+IMAGINATION → DESIGN → REALITY
+</footer>
+<script>
+function sendMessage(){
+const input=document.getElementById("message");
+const chat=document.getElementById("chat");
+const value=input.value.trim();
+if(!value)return;
+const line=document.createElement("p");
+line.textContent="أنت: "+value;
+chat.appendChild(line);
+const reply=document.createElement("p");
+reply.textContent="Nexus: وصلت رسالتك! هذه نسخة تجريبية للواجهة، وسيتم ربط الذكاء الاصطناعي لاحقاً.";
+chat.appendChild(reply);
+input.value="";
+chat.scrollTop=chat.scrollHeight;
+}
+</script>
+</body>
+</html>
